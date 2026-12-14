@@ -4,5 +4,5 @@ Bu depo, yeni öğrendiğim konuları ve temel kavramları düzenli olarak kayı
 
 ## Notlar
 
-| 14.12.2026 | Python Listeler | [Python/listeler.md](Python/listeler.md)
+| 14.12.2026 | Python Listeler | [python/listeler.md](python/listeler.md)
 
